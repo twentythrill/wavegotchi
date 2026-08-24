@@ -1,0 +1,33 @@
+# Built application files
+*.apk
+*.aar
+*.aab
+
+# Java / DEX files
+*.dex
+*.class
+
+# Generated build directories
+bin/
+gen/
+out/
+build/
+*/build/
+app/build/
+
+# Gradle files & local caches
+.gradle/
+.gradle-dist/
+.kotlin/
+buildOutput.log
+
+# Local SDK configuration (contains private paths)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
